@@ -1,0 +1,15 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/*
+!.vscode/settings.json
+
+# Dependencias y compilados
+node_modules/
+dist/
+
+# Temporales
+*.log
+*.tmp
